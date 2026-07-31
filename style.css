@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f2f2f2;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#calculator {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+#display {
+  width: 100%;
+  height: 60px;
+  font-size: 28px;
+  text-align: right;
+  margin-bottom: 15px;
+  padding-right: 10px;
+  box-sizing: border-box;
+}
+
+#buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 70px);
+  gap: 10px;
+}
+
+button {
+  height: 60px;
+  font-size: 22px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #e0e0e0;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #cfcfcf;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Operator Buttons */
+.operator {
+  background: #2196f3;
+  color: white;
+}
+
+.operator:hover {
+  background: #0b7dda;
+}
+
+/* Backspace Button */
+#backspace {
+  background: #ff9800;
+  color: white;
+}
+
+#backspace:hover {
+  background: #e68900;
+}
+
+/* Clear Button */
+#clear {
+  grid-column: span 4;
+  background: #f44336;
+  color: white;
+}
+
+#clear:hover {
+  background: #d32f2f;
+}
